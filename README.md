@@ -9,6 +9,7 @@ EcoTrack is an AI-powered Smart Campus Waste Management System designed to make 
 It provides a digital platform where students can report waste using photographs, AI can assist in identifying waste categories, cleaning staff can manage cleanup tasks, and administrators can monitor campus cleanliness through an interactive dashboard.
 
 ---
+Project Vercel Deployment Link : https://eco-track-i2ruteooe-arinrai39-designs-projects.vercel.app/
 
 ## 🌍 Problem Statement
 
